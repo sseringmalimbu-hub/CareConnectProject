@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #ffffff;
+    position: relative;
+}
+
+/* Logo */
+.logo h1 {
+    color: #0b2c5f;
+    font-weight: 800;
+    font-size: 2rem;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #0b2c5f;
+    font-size: 17px;
+    font-family: 'GlacialIndifferenceBold', Futura, sans-serif;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #1f5db3;
+}
+
+/* Login Button */
+.login-btn {
+    background-color: #0b2c5f;
+    color: white !important;
+    padding: 12px 40px;
+    border-radius: 12px;
+}
+
+.login-btn:hover {
+    background-color: #164488;
+}
+
+/* Hamburger Menu */
+#menu-toggle {
+    display: none;
+    font-size: 32px;
+    color: #0b2c5f;
+    cursor: pointer;
+}
+
+/* =====================
+   TABLET RESPONSIVE
+===================== */
+@media (max-width: 1024px) {
+
+    .navbar {
+        padding: 20px 30px;
+    }
+
+    .nav-links {
+        gap: 30px;
+    }
+
+    .login-btn {
+        padding: 10px 25px;
+    }
+}
+
+/* =====================
+   MOBILE RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px;
+    }
+
+    #menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        position: absolute;
+        top: 80px;
+        left: 0;
+
+        width: 100%;
+        background-color: white;
+        padding: 25px 0;
+
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .login-btn {
+        width: 180px;
+        text-align: center;
+    }
+
+    .logo h1 {
+        font-size: 1.6rem;
+    }
+}
+.first-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+  background-color: #e1eff3;
+  gap: 40px;
+  border: grey 1px;
+}
+
+.first-text {
+  max-width: 500px;
+}
+
+.first-text .label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2563eb;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  transition: 0.3;
+}
+
+
+.first-text h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1e3a8a;
+  line-height: 1.3;
+  margin-bottom: 20px;
+  transition: 0.3;
+}
+
+first-text h1:hover{
+   transform: scale(1.023);
+}
+
+.first-text p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.first-text p:hover{
+   transform: scale(1.023);
+}
+
+.image {
+  width: 500px;
+  height: 300px;
+  background-color: #e8eef8;
+  flex-shrink: 0;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.container{
+  display:flex;
+  justify-content: center;
+  gap:30px;
+  flex-wrap: wrap;
+  color: #0b2c5f;
+}
+
+.mission-vision {
+   text-align: center;
+   padding: 50px 20px;
+}
+
+.title h1{
+  text-decoration: underline;
+  color: #1e3a8a;
+}
+
+
+.point {
+    width: 500px;
+    padding: 40px;
+    background: #f5f5f5;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(1,0.44,0.34,0.22);
+    text-align: left;
+    border-left: 24px;
+    transition: 0.3;
+}
+
+.point:hover{
+  transform: 1;
+   box-shadow: 0 2px 8px rgba(1,1,1,1);
+
+}
+
+.point h2 {
+    color: #1f3b82;
+    margin-bottom: 15px;
+}
+
+.point p{
+  line-height: 15px;
+}
+
+.values {
+  padding: 40px 20px;
+  border: solid grey 2 px;
+  width: 100%;
+ 
+}
+
+.values h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.logos {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap;
+}
+
+.logo{
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 180px;
+   box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: 0.3;
+}
+
+.logo:hover{
+  transform: 1;
+ box-shadow: 0 2px 8px rgba(1,1,1,1);
+
+}
+
+
+.logo img {
+  width: 40px;
+  margin-bottom: 10px;
+}
+
+.logo h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.logo p {
+  font-size: 13px;
+  color: #555;
+}
+
+/*why*/
+
+.section {
+      display: flex;
+      gap: 30px;
+      width: 100%;
+      background: rgb(225, 238, 241);
+      border: 1px solid #575757;
+      border-radius: 8px;
+      padding: 30px;
+      background-image: url();
+    }
+
+    .why {
+      flex: 1;
+      border-right: 1px solid #ddd;
+      padding-right: 30px;
+    }
+
+    .why h2 {
+      font-size: 18px;
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    .why p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.6;
+    }
+    
+    .why button{
+      width: 150px;
+      height:50px;
+      font-size: 18px;
+      background-color:  rgb(41, 41, 229);
+      transition: 0.2s;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+      border: none;
+      
+    }
+    
+    .why button:hover{
+      background-color: #030369;
+    }
+
+    .why button:active{
+      background-color: green;
+    }
+
+    .right {
+      flex: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      box-shadow: 0 2px 8px rgba(1,1,1,1);
+      width: 380px;
+      height: 70px;
+      border-radius: 10px;
+      transition: 0.3;
+    }
+
+    .card:hover{
+      transform: 1;
+   box-shadow: 0 2px 8px rgba(1,1,1,1);
+    }
+
+    .card-text h3 {
+      font-size: 14px;
+      color: #222;
+      margin-bottom: 4px;
+      text-align: center;
+      padding-top: 10px;
+    }
+
+   .card-text p {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.5;
+    text-align: center;}
+/*responsive */
+@media (max-width: 768px) {
+  .first-section {
+    flex-direction: column;
+    padding: 40px 24px;
+    text-align: center;
+  }
+
+  .image {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .mission-section {
+    padding: 40px 24px;
+  }
+
+}
+  
